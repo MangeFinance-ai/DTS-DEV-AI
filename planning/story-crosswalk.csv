@@ -1,0 +1,12 @@
+planning_key,servicenow_number,servicenow_status,sprint,points,squad,repo,service,branch,merge_target,depends_on,title
+STRY0010028,STRY0010028,exists in ServiceNow,1,3,ai,DTS-DEV-AI,ai,feat/s1/ai/stry0010028,integration/pi1-s1,STRY0020024,Search and agent routes into Books
+STRY0020025,STRY0020025,exists in ServiceNow,1,2,ai,DTS-DEV-AI,ai,feat/s1/ai/stry0020025,integration/pi1-s1,STRY0020011,LiteLLM routing and budget configuration
+STRY0010027,STRY0010027,exists in ServiceNow,1,8,ai,DTS-DEV-AI,ai,feat/s1/ai/stry0010027,integration/pi1-s1,STRY0020025,AI asset registry and prompt dictionary
+STRY0020027,STRY0020027,exists in ServiceNow,1,1,ai,DTS-DEV-AI,ai,feat/s1/ai/stry0020027,integration/pi1-s1,STRY0020025,Agent harness and evaluation definition of done
+STRY0020002,STRY0020002,exists in ServiceNow,1,2,ai,DTS-DEV-AI,ai,feat/s1/ai/stry0020002,Review only,STRY0010027,Prompt dictionary consolidation review
+STRY0020028,STRY0020028,exists in ServiceNow,2,9,ai,DTS-DEV-AI,ai,feat/s2/ai/stry0020028,integration/pi1-s2,STRY0020036;STRY0020025,RAG retrieval and authorized routing
+STRY0020026,STRY0020026,exists in ServiceNow,2,11,ai,DTS-DEV-AI,ai,feat/s2/ai/stry0020026,integration/pi1-s2,STRY0020086;STRY0020025;STRY0020027;STRY0020086-S2;STRY0020028,Authorized in-app chatbot and tools
+N-INVENTORY,,"CREATE in ServiceNow first, then record the number",2,5,ai,DTS-DEV-AI,industry,feat/s2/industry/n-inventory,integration/pi1-s2,N-GL;N-AP,"Inventory, stock movement and COGS foundation"
+STRY0020026-S3,,"CREATE in ServiceNow first, then record the number",3,6,ai,DTS-DEV-AI,ai,feat/s3/ai/stry0020026-s3,integration/pi1-s3,STRY0020026;N-OUTBOX,Authorized in-app chatbot and tools — Sprint 3 integration & evidence
+N-AGENT,,"CREATE in ServiceNow first, then record the number",4,5,ai,DTS-DEV-AI,ai,feat/s4/ai/n-agent,integration/pi1-s4,N-SCOPE;STRY0020026;N-OUTBOX;STRY0020026-S3,"Agent identity, AP assistant and execution governance"
+N-INDUSTRY,,"CREATE in ServiceNow first, then record the number",5,5,ai,DTS-DEV-AI,industry,feat/s5/industry/n-industry,integration/pi1-s5,N-INVENTORY;N-FX;N-KPI,Future industry extension design and proof
